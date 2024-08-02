@@ -2,9 +2,6 @@
 1. [Installation](#Installation)
 2. [Scraping](#Scraping)
 
-## Installation
-The following instructions will guide you through setting up a copy of the project on your local machine for development and testing purposes.
-
 ### Prerequisites
 Before you begin, ensure you have the following installed:
 - Python 3.8 or higher
