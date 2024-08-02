@@ -1,4 +1,8 @@
-A limited version of the database is available in `data/box_scores.sql`. This data is optimized to be used on PostgresSQL and the following steps must be followed to ensure flawless data dump into your local system.
+A limited version of the database is available in `data/box_scores.sql`. This data is optimized to be used on PostgresSQL and the following steps must be followed to ensure flawless data dump into your local system. 
+
+**Note:** It is assumed that:
+* PostgreSQL is already installed to your computer.
+* The repository has already been cloned.
 
 ## Steps:
 
