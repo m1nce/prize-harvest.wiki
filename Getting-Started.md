@@ -20,6 +20,7 @@ Before you begin, ensure you have the following installed:
  ```
 
 3. **Install necessary Python Packages**
+Install into any python/conda environment of your choosing. 
  ```bash
  pip install -r /path/to/requirements.txt
  ```
