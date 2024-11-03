@@ -29,6 +29,18 @@ Install the necessary driver from [here](https://googlechromelabs.github.io/chro
 Then, unzip the download and open the file. Move the chromedriver to `usr/local/bin`.
 
 ## Scraping
+### .env
+1. **Create .env file**
+In the home directory, create a file called `.env` and follow this structure in the file:
+  ```.env
+  API_KEY=<YOUR API KEY>
+  DB_USER=postgres
+  DB_PASS=postgres
+  DB_HOST=localhost
+  DB_PORT=5432
+  ```
+Since `.env` is specified in the `.gitignore` file, there will likely be no issues security-wise.
+
 ### Database
 1. Create the database
  ```bash
