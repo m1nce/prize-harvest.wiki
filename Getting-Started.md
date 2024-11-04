@@ -40,7 +40,7 @@ In the home directory, create a file called `.env` and follow this structure in 
   DB_HOST=localhost
   DB_PORT=5432
   ```
-Since `.env` is specified in the `.gitignore` file, there will likely be no issues security-wise.\n
+Since `.env` is specified in the `.gitignore` file, there will likely be no issues security-wise.<br>
 API Key used from https://app.balldontlie.io/
 ### Database
 1. Create the database
